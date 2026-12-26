@@ -134,7 +134,7 @@ the missing coverage. Token totals cannot recover deleted requests or unrecorded
 
 ## Cost estimates
 
-The **Base API estimate** uses a fixed price table checked on **2026-09-23** against
+The **Base API estimate** uses a fixed price table checked on **2026-12-25** against
 [OpenAI pricing](https://developers.openai.com/api/docs/pricing) and
 [Claude pricing](https://platform.claude.com/docs/en/about-claude/pricing).
 Each usage record is priced using its recorded model, including separate read/write rates and
@@ -146,7 +146,8 @@ corresponding base model rate. Historical usage is valued at this price snapshot
 
 This is a **standard, short-context API equivalent**, not a bill or subscription allowance meter.
 It excludes priority/fast processing, long-context and regional premiums, tool fees, negotiated
-discounts, tax, and plan charges. It does not infer what you paid for Claude Pro/Max or ChatGPT.
+discounts, tax, and plan charges. Haiku 5.5 costs five times the listed rates on prompts over 100,000
+tokens, so long Haiku sessions are underestimated. It does not infer what you paid for Claude Pro/Max or ChatGPT.
 **Reported cost** is separate. OpenCode and Kilo record a USD cost per message; Claude transcripts
 rarely contain the SDK's `result.total_cost_usd` events, and Codex, Devin CLI, and Cursor record none. The plugin contacts
 no pricing or provider account API. Subscription allowances come from Paseo, whose daemon queries
